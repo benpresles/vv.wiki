@@ -3,6 +3,6 @@
 
 # Visual Studio 2022 Download and Install (Windows 10)
 To download Visual Studio 2022, click on the link below:
-[https://visualstudio.microsoft.com/fr/](https://visualstudio.microsoft.com/fr/)
+[https://visualstudio.microsoft.com](https://visualstudio.microsoft.com)
 
 To install:
