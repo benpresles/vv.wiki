@@ -15,9 +15,9 @@ This wiki presents you the installation steps of the tutorials for using these t
 ## 2. Pre-requisite sources and tools
 To use clitk, your system needs the following third party software (click on the link to get the download links a step by step installation instructions):
 * Visual Studio 2022 
-* ITK 4.13.3 
-* VTK 8.2 
-* Qt 5.12
+* ITK 4.13.3
+* VTK 8.2  
+* Qt 5.12 
 * Git 2.36.1 
 
 Other versions are compatible but not tested yet, we advise you to use the one indicated.
