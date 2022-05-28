@@ -67,41 +67,41 @@ Wait again the “Cmake generation finished” signal and then in “CMake Varia
 1. Checked “Show advanced variables”
 2. Make sure “Qt5***_DIR” option is correct. The good folder is YOURQT5FOLDER/5.12.2/msvc2017_64/lib/cmake/Qt5*** (see the image below). 
 If you have made a change:
-> Save the CMakeSettings.json file (“File” > “Save CMakeSettings.json” or Ctrl + S)
-> The option is checked and not in bold
+* Save the CMakeSettings.json file (“File” > “Save CMakeSettings.json” or Ctrl + S)
+* The option is checked and not in bold
 
 ![clitk55](https://user-images.githubusercontent.com/106101286/170834100-a4bbd7da-8597-44dc-9592-1fae205ae560.png)
 
 3. Make sure “ITK_DIR” option is correct. The good folder is “YOURITKFOLDER/out/install/x64-Debug/lib/cmake/ITK-4.13”. 
 If you have made a change:
-> Save the CMakeSettings.json file (“File” > “Save CMakeSettings.json” or Ctrl + S)
-> The option is checked and not in bold
+* Save the CMakeSettings.json file (“File” > “Save CMakeSettings.json” or Ctrl + S)
+* The option is checked and not in bold
 
 4. Make sure “VTK_DIR” option is correct. The good folder is “YOURVTKFOLDER/out/install/x64-Debug/lib/cmake/vtk-8.2”. 
 If you have made a change:
-> Save the CMakeSettings.json file (“File” > “Save CMakeSettings.json” or Ctrl + S)
-> The option is checked and not in bold
+* Save the CMakeSettings.json file (“File” > “Save CMakeSettings.json” or Ctrl + S)
+* The option is checked and not in bold
 
 5. Checked “CLITK_BUILD_REGISTRATION”, this option is now checked and in blod 
-> Save the CMakeSettings.json file (File > Save CMakeSettings.json or Ctrl + S)
-> The option is checked and not in bold
+* Save the CMakeSettings.json file (File > Save CMakeSettings.json or Ctrl + S)
+* The option is checked and not in bold
 6. Checked “CLITK_BUILD_SEGMENTATION”, this option is now checked and in blod 
-> Save the CMakeSettings.json file (File > Save CMakeSettings.json or Ctrl + S)
-> The option is checked and not in bold
+* Save the CMakeSettings.json file (File > Save CMakeSettings.json or Ctrl + S)
+* The option is checked and not in bold
 
 7. Checked “CLITK_BUILD_TOOLS”, this option is now checked and in blod 
-> Save the CMakeSettings.json file (File > Save CMakeSettings.json or Ctrl + S)
-> The option is checked and not in bold
+* Save the CMakeSettings.json file (File > Save CMakeSettings.json or Ctrl + S)
+* The option is checked and not in bold
 
 8. Checked “CLITK_EXPERIMENTAL”, this option is now checked and in blod 
-> Save the CMakeSettings.json file (File > Save CMakeSettings.json or Ctrl + S)
-> The option is checked and not in bold
+* Save the CMakeSettings.json file (File > Save CMakeSettings.json or Ctrl + S)
+* The option is checked and not in bold
 
 CAUTION: At this step, make sure that all changes have been applied correctly.
 
 9. To compil, 
-> Click on “Build” > “Build All” in the menu bar
-> Click on “Build” > “Install clitk” in the menu bar
+* Click on “Build” > “Build All” in the menu bar
+* Click on “Build” > “Install clitk” in the menu bar
 clITK is now install in “YOURclITKFOLDER/vv-master/out/install/x64-Debug/bin” for users or “YOURclITKFOLDER/vv/out/install/x64-Debug/bin” for contributors  by default (you can change this folder with the option “CMAKE_INSTALL_PREFIX”)
 
 10. PATH environment variable update
