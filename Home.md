@@ -69,7 +69,7 @@ The clitkPoject is now in **“YOURclITKFOLDER\vv”**.
 <br>
 
 ## 4. Compiling clITK
-Open Visual Studio 2022 and click on **“Open a local folder”**.  
+Open Visual Studio 2022 and click on **“Open a local folder”**:  
 ![VSopening22](https://user-images.githubusercontent.com/106101286/170834056-6a939952-6e94-4a03-beea-6d9d5f4ff8db.png)
 
 <br>  
