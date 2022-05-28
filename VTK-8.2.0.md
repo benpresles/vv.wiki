@@ -26,24 +26,26 @@ Select the folder "YOURVTKFOLDER". Wait the ending of CMake process (the output 
 
 ![VTK22](https://user-images.githubusercontent.com/106101286/170846294-e99510d9-d389-4d00-b35a-cd9a546f2076.png)
 
+<br>
+
 Wait again the “Cmake generation finished” signal and then in “CMake Variables and cache”:  
 1. Checked “Show advanced variables”  
 2. Make sure **“BUILD_SHARED_LIBS”** option is checked if so, go to the step 3. Otherwise, checked it. This option is now checked and in blod  
-> Save the CMakeSettings.json file (File > Save CMakeSettings.json or Ctrl + S)  
-> The option is checked and not in bold  
+* Save the CMakeSettings.json file (File > Save CMakeSettings.json or Ctrl + S)  
+* The option is checked and not in bold  
 
 ![VTK33](https://user-images.githubusercontent.com/106101286/170846306-f60ff35b-ca5b-48a8-9dd7-5428a4b0380d.png)
 
 <br>
 
 3. Checked **“VTK_Group_Qt”**, this option is now checked and in blod  
-> Save the CMakeSettings.json file (“File” > “Save CMakeSettings.json” or Ctrl + S)  
-> The option is checked and not in bold  
+* Save the CMakeSettings.json file (“File” > “Save CMakeSettings.json” or Ctrl + S)  
+* The option is checked and not in bold  
   
 4. Make sure **“Qt5_DIR”** option is correct. The good folder is YOURQT5FOLDER/5.12.2/msvc2017_64/lib/cmake/Qt5. If Visual Studio doesn’t detect it automatically, fill in this input field. Check also all Qt5***_DIR in order to have coherent folders (see the figure below). 
 If you have made a change:  
-> Save the CMakeSettings.json file (“File” > “Save CMakeSettings.json” or Ctrl + S)  
-> The option is checked and not in bold  
+* Save the CMakeSettings.json file (“File” > “Save CMakeSettings.json” or Ctrl + S)  
+* The option is checked and not in bold  
 
 ![VTK44](https://user-images.githubusercontent.com/106101286/170846342-4d01c12d-b281-481c-9a67-b6e1711c5cc9.png)
 
@@ -52,8 +54,8 @@ If you have made a change:
 **CAUTION: At this step, make sure that all changes have been applied correctly.**  
 
 5. To compil,  
-> Click on **“Build” > “Build All”** in the menu bar  
-> Click on **“Build” > “Install VTK”** in the menu bar  
+* Click on **“Build” > “Build All”** in the menu bar  
+* Click on **“Build” > “Install VTK”** in the menu bar  
 VTK is now install in YOURVTKFOLDER/out/install/x64-Debug by default (you can change this folder with the option CMAKE_INSTALL_PREFIX)
 
 
