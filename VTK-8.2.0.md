@@ -42,6 +42,8 @@ Wait again the “Cmake generation finished” signal and then in “CMake Varia
 * Save the CMakeSettings.json file (“File” > “Save CMakeSettings.json” or Ctrl + S)  
 * The option is checked and not in bold  
   
+<br>
+
 4. Make sure **“Qt5_DIR”** option is correct. The good folder is YOURQT5FOLDER/5.12.2/msvc2017_64/lib/cmake/Qt5. If Visual Studio doesn’t detect it automatically, fill in this input field. Check also all Qt5***_DIR in order to have coherent folders (see the figure below). 
 If you have made a change:  
 * Save the CMakeSettings.json file (“File” > “Save CMakeSettings.json” or Ctrl + S)  
