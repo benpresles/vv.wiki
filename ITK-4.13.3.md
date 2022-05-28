@@ -2,6 +2,8 @@
 
 ITK (for Insight Toolkit) is an open-source, cross-platform library that provides developers with an extensive suite of software tools for image analysis. This library is necessary to use clITK.
 
+<br>
+
 ## To download
 Click on the link below: [https://itk.org/download/](https://itk.org/download/)
 In “An Earlier Release - No longer supported (4.13.3) > Library Source Code” click on “InsightToolkit-4.13.3.zip“ to download.
@@ -10,6 +12,8 @@ In “An Earlier Release - No longer supported (4.13.3) > Library Source Code”
 
 Create a folder “YOURITKFOLDER”. Uncompressed “InsightToolkit-4.13.3.zip“ here.
 CAUTION: this path must not be longer than 35 characters, otherwise you may get an error message when you open the folder with Visual Studio 2022.
+
+<br>
 
 ## To compil
 Open Visual Studio 2022 and click on **“Open a local folder”**.
