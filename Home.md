@@ -58,13 +58,13 @@ Click on **“Code”** button and then click on the button next to the URL to c
 ![clitk22](https://user-images.githubusercontent.com/106101286/170833913-cec52fd7-bbe6-4394-9d01-118cf260ab24.png)
 
 
-In your Git folder, launch **“git-cmd.exe”**:
+In your Git folder, launch **“git-cmd.exe”**.  
+Go to **“YOURclITKFOLDER”** and enter the command **“git clone + the copied URL"** ([https://github.com/benpresles/vv.git](https://github.com/benpresles/vv.git)).  
+The clitkPoject is now in **“YOURclITKFOLDER\vv”**:  
 
 ![clitk3](https://user-images.githubusercontent.com/106101286/170833919-0664e904-64e2-4c9e-b691-4855427b0f29.png)
 
 
-Go to **“YOURclITKFOLDER”** and enter the command **“git clone + the copied URL"** ([https://github.com/benpresles/vv.git](https://github.com/benpresles/vv.git)).
-The clitkPoject is now in **“YOURclITKFOLDER\vv”**.
 
 <br>
 
@@ -91,7 +91,7 @@ Wait again the “Cmake generation finished” signal and then in “CMake Varia
 <br>
 
 2. Make sure **“Qt5\*\*\*_DIR”** option is correct.  
-The good folder is **"YOURQT5FOLDER/5.12.2/msvc2017_64/lib/cmake/Qt5\*\*\*"** (see the image below). 
+The good folder is **"YOURQT5FOLDER/5.12.2/msvc2017_64/lib/cmake/Qt5\*\*\*"** (see the image below).  
 If you have made a change:
 * Save the CMakeSettings.json file (“File” > “Save CMakeSettings.json” or Ctrl + S)
 * The option is checked and not in bold
@@ -101,14 +101,14 @@ If you have made a change:
 <br>  
 
 3. Make sure **“ITK_DIR”** option is correct.  
-The good folder is **“YOURITKFOLDER/out/install/x64-Debug/lib/cmake/ITK-4.13”**. 
+The good folder is **“YOURITKFOLDER/out/install/x64-Debug/lib/cmake/ITK-4.13”**.  
 If you have made a change:
 * Save the CMakeSettings.json file (“File” > “Save CMakeSettings.json” or Ctrl + S)
 * The option is checked and not in bold
 <br>
 
 4. Make sure **“VTK_DIR”** option is correct.  
-The good folder is **“YOURVTKFOLDER/out/install/x64-Debug/lib/cmake/vtk-8.2”**. 
+The good folder is **“YOURVTKFOLDER/out/install/x64-Debug/lib/cmake/vtk-8.2”**.  
 If you have made a change:
 * Save the CMakeSettings.json file (“File” > “Save CMakeSettings.json” or Ctrl + S)
 * The option is checked and not in bold
@@ -176,6 +176,7 @@ Work in progress...
 <br>
 
 ## 6. Create a new tool for clITK
-Work in progress...
+Work in progress...  
+  
 
 
