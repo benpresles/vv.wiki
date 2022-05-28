@@ -22,7 +22,7 @@ clITK (for Command Line Insight Toolkit) is a toolbox for medical image processi
 
 ## 2. Pre-requisite sources and tools
 To use clitk, your system needs the following third party software (click on the link to get the download links a step by step installation instructions):
-* [Visual Studio 2022 Download and Install](https://github.com/benpresles/vv/wiki/Visual-Studio-2022-Download-and-Install) 
+* [Visual Studio 2022](https://github.com/benpresles/vv/wiki/Visual-Studio-2022) 
 * ITK 4.13.3
 * VTK 8.2  
 * Qt 5.12 
