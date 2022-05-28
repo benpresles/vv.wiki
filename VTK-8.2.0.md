@@ -55,6 +55,8 @@ If you have made a change:
 
 **CAUTION: At this step, make sure that all changes have been applied correctly.**  
 
+<br>
+
 5. To compil,  
 * Click on **“Build” > “Build All”** in the menu bar  
 * Click on **“Build” > “Install VTK”** in the menu bar  
