@@ -5,12 +5,12 @@ ITK (for Insight Toolkit) is an open-source, cross-platform library that provide
 <br>
 
 ## To download
-Click on the link below: [https://itk.org/download/](https://itk.org/download/)
+Click on the link below: [https://itk.org/download/](https://itk.org/download/)  
 In “An Earlier Release - No longer supported (4.13.3) > Library Source Code” click on “InsightToolkit-4.13.3.zip“ to download.
 
 ![ITK11](https://user-images.githubusercontent.com/106101286/170846069-1ef84ff9-b647-4ddd-b73f-36a5eed778c8.png)
 
-Create a folder “YOURITKFOLDER”. Uncompressed “InsightToolkit-4.13.3.zip“ here.
+Create a folder “YOURITKFOLDER”. Uncompressed “InsightToolkit-4.13.3.zip“ here.  
 CAUTION: this path must not be longer than 35 characters, otherwise you may get an error message when you open the folder with Visual Studio 2022.
 
 <br>
