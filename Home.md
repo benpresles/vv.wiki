@@ -1,8 +1,10 @@
 ![logo homepage](https://user-images.githubusercontent.com/106101286/170833805-7a114f01-1a8b-4173-90a1-bdc9c85d77b4.png)
 
+<br/>
 ## 1. clITK ?
 clITK (for Command Line Insight Toolkit) is a toolbox for medical image processing and analysis. This set of solutions includes algorithms for pre-processing, segmentation, registration, analysis, evaluation of the results obtained as well as the VV visualization tool and more! This wiki presents you the installation steps of the tutorials for using these tools.
 
+<br/>
 ## Contents
 
 1. [clITK ?](#1-clITK)
@@ -12,6 +14,7 @@ clITK (for Command Line Insight Toolkit) is a toolbox for medical image processi
 5. [clITK tools Wiki and examples](#5-clitk-tools-wiki-and-examples)
 6. [Create a new tool for clITK](#6-creat-a-new-tool-for-clitk)
 
+<br/>
 ## 2. Pre-requisite sources and tools
 To use clitk, your system needs the following third party software (click on the link to get the download links a step by step installation instructions):
 * [Visual Studio 2022 Download and Install](https://github.com/benpresles/vv/wiki/Visual-Studio-2022-Download-and-Install) 
@@ -22,6 +25,7 @@ To use clitk, your system needs the following third party software (click on the
 
 Other versions are compatible but not tested yet, we advise you to use the one indicated.
 
+<br/>
 ## 3. Download clITK
 Create on your computer a folder “YOURclITKFOLDER”.
 Depending on your use of clITK there are 2 ways to download it:
@@ -52,7 +56,7 @@ In your Git folder, launch “git-cmd.exe”
 Go to “YOURclITKFOLDER” and enter the command “git clone” + paste the copied URL ([https://github.com/benpresles/vv.git](https://github.com/benpresles/vv.git)) > “press “Enter”.
 The clitkPoject is now in “YOURclITKFOLDER\vv”.
 
-
+<br/>
 ## 4. Compiling clITK
 Open Visual Studio 2022 and click on “Open a local folder”.
 ![VSopening22](https://user-images.githubusercontent.com/106101286/170834056-6a939952-6e94-4a03-beea-6d9d5f4ff8db.png)
@@ -76,34 +80,35 @@ If you have made a change:
 If you have made a change:
 * Save the CMakeSettings.json file (“File” > “Save CMakeSettings.json” or Ctrl + S)
 * The option is checked and not in bold
-
+<br/>
 4. Make sure “VTK_DIR” option is correct. The good folder is “YOURVTKFOLDER/out/install/x64-Debug/lib/cmake/vtk-8.2”. 
 If you have made a change:
 * Save the CMakeSettings.json file (“File” > “Save CMakeSettings.json” or Ctrl + S)
 * The option is checked and not in bold
-
+<br/>
 5. Checked “CLITK_BUILD_REGISTRATION”, this option is now checked and in blod 
 * Save the CMakeSettings.json file (File > Save CMakeSettings.json or Ctrl + S)
 * The option is checked and not in bold
+<br/>
 6. Checked “CLITK_BUILD_SEGMENTATION”, this option is now checked and in blod 
 * Save the CMakeSettings.json file (File > Save CMakeSettings.json or Ctrl + S)
 * The option is checked and not in bold
-
+<br/>
 7. Checked “CLITK_BUILD_TOOLS”, this option is now checked and in blod 
 * Save the CMakeSettings.json file (File > Save CMakeSettings.json or Ctrl + S)
 * The option is checked and not in bold
-
+<br/>
 8. Checked “CLITK_EXPERIMENTAL”, this option is now checked and in blod 
 * Save the CMakeSettings.json file (File > Save CMakeSettings.json or Ctrl + S)
 * The option is checked and not in bold
-
-CAUTION: At this step, make sure that all changes have been applied correctly.
-
+<br/>
+**CAUTION: At this step, make sure that all changes have been applied correctly.**
+<br/>
 9. To compil, 
 * Click on “Build” > “Build All” in the menu bar
 * Click on “Build” > “Install clitk” in the menu bar
 clITK is now install in “YOURclITKFOLDER/vv-master/out/install/x64-Debug/bin” for users or “YOURclITKFOLDER/vv/out/install/x64-Debug/bin” for contributors  by default (you can change this folder with the option “CMAKE_INSTALL_PREFIX”)
-
+<br/>
 10. PATH environment variable update
 For Windows 10 system:
 Press “Start” button > enter “Edit the system environment variables” (you must be Administrator to do that)
@@ -125,9 +130,11 @@ For contributors, click on “New” button and add YOURclITKFOLDER\vv\out\insta
 
 Now, you can use all tools in YOURclITKFOLDER\vv-master\out\install\x64-Debug\bin for users or YOURclITKFOLDER\vv\out\install\x64-Debug\bin for contributors
 
+<br/>
 ## 5. clITK tools Wiki and examples
 Work in progress...
 
+<br/>
 ## 6. Create a new tool for clITK
 Work in progress...
 
