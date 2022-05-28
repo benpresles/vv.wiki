@@ -38,7 +38,7 @@ Depending on your use of clITK there are 2 ways to download it:
 1. For users, simple download of the archive
 2. For contributors, use git to download and upload files)
 
-**For users**
+**For users**  
 Click on the link below: [https://github.com/benpresles/vv](https://github.com/benpresles/vv) 
 Click on **“Code”** green button > **“Download ZIP”**
 
@@ -47,7 +47,7 @@ Click on **“Code”** green button > **“Download ZIP”**
 
 Uncompressed the vv-master.zip files in the folder **“YOURclITKFOLDER\vv-master”**
 
-**For contributors**
+**For contributors**  
 Click on the link below: [https://github.com/benpresles/vv](https://github.com/benpresles/vv) 
 Click on “Code” green button and then click on the button next to the URL to copy it.
 
@@ -139,16 +139,12 @@ In “System variables” square, double click on “Path” to edit the PATH en
 
 ![WinEnvironmentVariables](https://user-images.githubusercontent.com/106101286/170834151-2cffcaaa-3821-4674-b567-8cb2f59bf147.png)
 
-Click on “New” button and add "YOURQT5FOLDER\5.12.2\msvc2017_64\bin"
-
-Click on “New” button and add "YOURITKFOLDER\out\install\x64-Debug\bin"
-
-Click on “New” button and add "YOURVTKFOLDER\out\install\x64-Debug\bin"
-
-For users, click on “New” button and add 
+* Click on “New” button and add "YOURQT5FOLDER\5.12.2\msvc2017_64\bin"
+* Click on “New” button and add "YOURITKFOLDER\out\install\x64-Debug\bin"
+* Click on “New” button and add "YOURVTKFOLDER\out\install\x64-Debug\bin"
+* For users, click on “New” button and add  
 "YOURclITKFOLDER\vv-master\out\install\x64-Debug\bin"
-
-For contributors, click on “New” button and add 
+* For contributors, click on “New” button and add  
 "YOURclITKFOLDER\vv\out\install\x64-Debug\bin"
 
 ![WinEditEnvironmentVariable](https://user-images.githubusercontent.com/106101286/170834163-35eed990-b50d-4a83-9ff6-35155bf4e3f7.png)
