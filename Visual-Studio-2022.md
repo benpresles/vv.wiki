@@ -9,7 +9,7 @@ Choose Download Visual Studio > Community 2022
 
 <br>
 
-## To Install  
+## To install  
 Click on VisualStudioSetup.exe file (in Download folder by default).  
 During installation, check **“Desktop development with C++”**  
 ![VS22](https://user-images.githubusercontent.com/106101286/170844303-21d36985-4a07-4799-843c-31a3d2ead40f.png)
