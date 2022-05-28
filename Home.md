@@ -31,25 +31,104 @@ Depending on your use of clITK there are 2 ways to download it:
 For users
 Click on the link below: [https://github.com/benpresles/vv](https://github.com/benpresles/vv) 
 Click on “Code” green button > “Download ZIP”
+
 ![clitk11](https://user-images.githubusercontent.com/106101286/170833898-df0155d9-b491-40f4-aa43-c04471367567.png)
+
 
 Uncompressed the vv-master.zip files in the folder “YOURclITKFOLDER\vv-master”
 
 For contributors
 Click on the link below: [https://github.com/benpresles/vv](https://github.com/benpresles/vv) 
 Click on “Code” green button and then click on the button next to the URL to copy it.
+
 ![clitk22](https://user-images.githubusercontent.com/106101286/170833913-cec52fd7-bbe6-4394-9d01-118cf260ab24.png)
 
+
 In your Git folder, launch “git-cmd.exe”
+
 ![clitk3](https://user-images.githubusercontent.com/106101286/170833919-0664e904-64e2-4c9e-b691-4855427b0f29.png)
+
 
 Go to “YOURclITKFOLDER” and enter the command “git clone” + paste the copied URL ([https://github.com/benpresles/vv.git](https://github.com/benpresles/vv.git)) > “press “Enter”.
 The clitkPoject is now in “YOURclITKFOLDER\vv”.
 
 
 ## 4. Compiling clITK
+Open Visual Studio 2022 and click on “Open a local folder”.
+![VSopening22](https://user-images.githubusercontent.com/106101286/170834056-6a939952-6e94-4a03-beea-6d9d5f4ff8db.png)
 
+For users only, select the folder “YOURclITKFOLDER\vv-master”
+For contributors, select the folder “YOURclITKFOLDER\vv” 
+Wait the ending of CMake process (the output from CMake is displayed in the “Output” square in Visual Studio window). When the Cmake shows the message “CMake generation finished”, click on “Open CMake Settings editor” to edit the compilation parameters of clITK.
+
+![clitk44](https://user-images.githubusercontent.com/106101286/170834085-fbeb538f-2568-41a6-98ac-09022fa7188f.png)
+
+Wait again the “Cmake generation finished” signal and then in “CMake Variables and cache”:
+1. Checked “Show advanced variables”
+2. Make sure “Qt5***_DIR” option is correct. The good folder is YOURQT5FOLDER/5.12.2/msvc2017_64/lib/cmake/Qt5*** (see the image below). 
+If you have made a change:
+> Save the CMakeSettings.json file (“File” > “Save CMakeSettings.json” or Ctrl + S)
+> The option is checked and not in bold
+
+![clitk55](https://user-images.githubusercontent.com/106101286/170834100-a4bbd7da-8597-44dc-9592-1fae205ae560.png)
+
+3. Make sure “ITK_DIR” option is correct. The good folder is “YOURITKFOLDER/out/install/x64-Debug/lib/cmake/ITK-4.13”. 
+If you have made a change:
+> Save the CMakeSettings.json file (“File” > “Save CMakeSettings.json” or Ctrl + S)
+> The option is checked and not in bold
+
+4. Make sure “VTK_DIR” option is correct. The good folder is “YOURVTKFOLDER/out/install/x64-Debug/lib/cmake/vtk-8.2”. 
+If you have made a change:
+> Save the CMakeSettings.json file (“File” > “Save CMakeSettings.json” or Ctrl + S)
+> The option is checked and not in bold
+
+5. Checked “CLITK_BUILD_REGISTRATION”, this option is now checked and in blod 
+> Save the CMakeSettings.json file (File > Save CMakeSettings.json or Ctrl + S)
+> The option is checked and not in bold
+6. Checked “CLITK_BUILD_SEGMENTATION”, this option is now checked and in blod 
+> Save the CMakeSettings.json file (File > Save CMakeSettings.json or Ctrl + S)
+> The option is checked and not in bold
+
+7. Checked “CLITK_BUILD_TOOLS”, this option is now checked and in blod 
+> Save the CMakeSettings.json file (File > Save CMakeSettings.json or Ctrl + S)
+> The option is checked and not in bold
+
+8. Checked “CLITK_EXPERIMENTAL”, this option is now checked and in blod 
+> Save the CMakeSettings.json file (File > Save CMakeSettings.json or Ctrl + S)
+> The option is checked and not in bold
+
+CAUTION: At this step, make sure that all changes have been applied correctly.
+
+9. To compil, 
+> Click on “Build” > “Build All” in the menu bar
+> Click on “Build” > “Install clitk” in the menu bar
+clITK is now install in “YOURclITKFOLDER/vv-master/out/install/x64-Debug/bin” for users or “YOURclITKFOLDER/vv/out/install/x64-Debug/bin” for contributors  by default (you can change this folder with the option “CMAKE_INSTALL_PREFIX”)
+
+10. PATH environment variable update
+For Windows 10 system:
+Press “Start” button > enter “Edit the system environment variables” (you must be Administrator to do that)
+Click on “Environment variables” button
+
+![WinSystemProperties](https://user-images.githubusercontent.com/106101286/170834131-8db53255-cac0-41d2-976a-a4bcfeaf0d0b.png)
+
+In “System variables” square, double click on “Path” to edit the PATH environment variable.
+
+![WinEnvironmentVariables](https://user-images.githubusercontent.com/106101286/170834151-2cffcaaa-3821-4674-b567-8cb2f59bf147.png)
+
+Click on “New” button and add YOURQT5FOLDER\5.12.2\msvc2017_64\bin
+Click on “New” button and add YOURITKFOLDER\out\install\x64-Debug\bin
+Click on “New” button and add YOURVTKFOLDER\out\install\x64-Debug\bin
+For users, click on “New” button and add YOURclITKFOLDER\vv-master\out\install\x64-Debug\bin
+For contributors, click on “New” button and add YOURclITKFOLDER\vv\out\install\x64-Debug\bin
+
+![WinEditEnvironmentVariable](https://user-images.githubusercontent.com/106101286/170834163-35eed990-b50d-4a83-9ff6-35155bf4e3f7.png)
+
+Now, you can use all tools in YOURclITKFOLDER\vv-master\out\install\x64-Debug\bin for users or YOURclITKFOLDER\vv\out\install\x64-Debug\bin for contributors
 
 ## 5. clITK tools Wiki and examples
+Work in progress...
+
+## 6. Create a new tool for clITK
+Work in progress...
 
 
