@@ -128,6 +128,7 @@ clITK is now install in “YOURclITKFOLDER/vv-master/out/install/x64-Debug/bin�
 <br>
 
 10. **PATH environment variable update**
+
 For Windows 10 system:
 Press “Start” button > enter “Edit the system environment variables” (you must be Administrator to do that)
 Click on “Environment variables” button
