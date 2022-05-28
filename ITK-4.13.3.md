@@ -32,22 +32,26 @@ Wait the ending of CMake process (the output from CMake is displayed in the “O
 Wait again the “Cmake generation finished” signal and then in “CMake Variables and cache”:  
 1. Checked “Show advanced variables”  
 2. Checked **“BUILD_SHARED_LIBS”**, this option is now checked and in blod  
-> Save the CMakeSettings.json file (File > Save CMakeSettings.json or Ctrl + S)  
-> The option is checked and not in bold  
+* Save the CMakeSettings.json file (File > Save CMakeSettings.json or Ctrl + S)  
+* The option is checked and not in bold  
 
 ![ITK44](https://user-images.githubusercontent.com/106101286/170846130-6fe6ef61-0381-4be3-99b3-344f772c9774.png)
 
 <br>
 
 3. Checked **“Module_ITKReview”**, this option is now checked and in blod  
-> Save the CMakeSettings.json file (“File” > “Save CMakeSettings.json” or Ctrl + S)  
-> The option is checked and not in bold  
+* Save the CMakeSettings.json file (“File” > “Save CMakeSettings.json” or Ctrl + S)  
+* The option is checked and not in bold  
+
+<br>
 
 **CAUTION: At this step, make sure that all changes have been applied correctly.**  
 
+<br>
+
 4. To compil, 
-> Click on **“Build” > “Build All”** in the menu bar  
-> Click on **“Build” > “Install ITK”** in the menu bar  
+* Click on **“Build” > “Build All”** in the menu bar  
+* Click on **“Build” > “Install ITK”** in the menu bar  
 ITK is now install in YOURITKFOLDER/out/install/x64-Debug by default (you can change this folder with the option CMAKE_INSTALL_PREFIX)  
 
 
