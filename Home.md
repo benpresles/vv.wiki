@@ -4,23 +4,21 @@
 
 <br>
   
-## 1. clITK ?
 clITK (for Command Line Insight Toolkit) is a toolbox for medical image processing and analysis. This set of solutions includes algorithms for pre-processing, segmentation, registration, analysis, evaluation of the results obtained as well as the VV visualization tool and more. This wiki presents you the installation steps of the tutorials for using these tools.
 
 <br>
 
 ## Contents
 
-1. [clITK ?](#1-clITK)
-2. [Pre-requisite sources and tools](#2-pre-requisite-sources-and-tools)
-3. [Download clITK](#3-download-clitk)
-4. [Compiling clITK](#4-compiling-clitk)
-5. [clITK tools Wiki and examples](#5-clitk-tools-wiki-and-examples)
-6. [Create a new tool for clITK](#6-creat-a-new-tool-for-clitk)
+1. [Pre-requisite sources and tools](#1-pre-requisite-sources-and-tools)
+2. [Download clITK](#2-download-clitk)
+3. [Compiling clITK](#3-compiling-clitk)
+4. [clITK tools Wiki and examples](#4-clitk-tools-wiki-and-examples)
+5. [Create a new tool for clITK](#5-creat-a-new-tool-for-clitk)
 
 <br>
 
-## 2. Pre-requisite sources and tools
+## 1. Pre-requisite sources and tools
 To use clitk, your system needs the following third party software (click on the link to get the download links a step by step installation instructions):
 * [Visual Studio 2022](https://github.com/benpresles/vv/wiki/Visual-Studio-2022)  
 * [Qt 5.12](https://github.com/benpresles/vv/wiki/Qt-5.12)  
@@ -32,7 +30,7 @@ Other versions are compatible but not tested yet, we advise you to use the one i
 
 <br>
 
-## 3. Download clITK
+## 2. Download clITK
 Create on your computer a folder **“YOURclITKFOLDER”**.
 Depending on your use of clITK there are 2 ways to download it:
 1. For users, simple download of the archive
@@ -68,7 +66,7 @@ The clitkPoject is now in **“YOURclITKFOLDER\vv”**:
 
 <br>
 
-## 4. Compiling clITK
+## 3. Compiling clITK
 Open Visual Studio 2022 and click on **“Open a local folder”**:  
 ![VSopening22](https://user-images.githubusercontent.com/106101286/170834056-6a939952-6e94-4a03-beea-6d9d5f4ff8db.png)
 
@@ -170,12 +168,12 @@ Now, you can use all tools in "YOURclITKFOLDER\vv-master\out\install\x64-Debug\b
 
 <br>
 
-## 5. clITK tools Wiki and examples
+## 4. clITK tools Wiki and examples
 Work in progress...
 
 <br>
 
-## 6. Create a new tool for clITK
+## 5. Create a new tool for clITK
 Work in progress...  
   
 
