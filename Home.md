@@ -1,4 +1,4 @@
-<br>
+  
 
 ![logo homepage](https://user-images.githubusercontent.com/106101286/170833805-7a114f01-1a8b-4173-90a1-bdc9c85d77b4.png)
 
@@ -47,7 +47,7 @@ Click on **“Code”** button > **“Download ZIP”**
 ![clitk11](https://user-images.githubusercontent.com/106101286/170833898-df0155d9-b491-40f4-aa43-c04471367567.png)
 
 
-Uncompressed the vv-master.zip files in the folder **“YOURclITKFOLDER\vv-master”**
+Uncompressed the vv-master.zip files in the folder **“YOURclITKFOLDER\vv-master”**.
 
 <br>  
 
@@ -58,7 +58,7 @@ Click on **“Code”** button and then click on the button next to the URL to c
 ![clitk22](https://user-images.githubusercontent.com/106101286/170833913-cec52fd7-bbe6-4394-9d01-118cf260ab24.png)
 
 
-In your Git folder, launch **“git-cmd.exe”**
+In your Git folder, launch **“git-cmd.exe”**.
 
 ![clitk3](https://user-images.githubusercontent.com/106101286/170833919-0664e904-64e2-4c9e-b691-4855427b0f29.png)
 
