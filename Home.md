@@ -63,20 +63,24 @@ In your Git folder, launch **“git-cmd.exe”**
 ![clitk3](https://user-images.githubusercontent.com/106101286/170833919-0664e904-64e2-4c9e-b691-4855427b0f29.png)
 
 
-Go to **“YOURclITKFOLDER”** and enter the command **“git clone” + the copied URL** ([https://github.com/benpresles/vv.git](https://github.com/benpresles/vv.git)).
+Go to **“YOURclITKFOLDER”** and enter the command **“git clone + the copied URL"** ([https://github.com/benpresles/vv.git](https://github.com/benpresles/vv.git)).
 The clitkPoject is now in **“YOURclITKFOLDER\vv”**.
 
 <br>
 
 ## 4. Compiling clITK
-Open Visual Studio 2022 and click on **“Open a local folder”**.
+Open Visual Studio 2022 and click on **“Open a local folder”**.  
 ![VSopening22](https://user-images.githubusercontent.com/106101286/170834056-6a939952-6e94-4a03-beea-6d9d5f4ff8db.png)
+
+<br>  
 
 For users only, select the folder **“YOURclITKFOLDER\vv-master”.**  
 For contributors, select the folder **“YOURclITKFOLDER\vv”.**  
-Wait the ending of CMake process (the output from CMake is displayed in the “Output” square in Visual Studio window). When the Cmake shows the message “CMake generation finished”, click on “Open CMake Settings editor” to edit the compilation parameters of clITK.
+Wait the ending of CMake process (the output from CMake is displayed in the “Output” square in Visual Studio window). When the Cmake shows the message “CMake generation finished”, click on **“Open CMake Settings editor”** to edit the compilation parameters of clITK.
 
 ![clitk44](https://user-images.githubusercontent.com/106101286/170834085-fbeb538f-2568-41a6-98ac-09022fa7188f.png)
+
+<br>  
 
 Wait again the “Cmake generation finished” signal and then in “CMake Variables and cache”:
 
@@ -131,7 +135,8 @@ If you have made a change:
 <br>
 
 **CAUTION: At this step, make sure that all changes have been applied correctly.**
-<br>
+
+<br>  
 
 9. To compil, 
 * Click on **“Build” > “Build All”** in the menu bar
@@ -155,13 +160,13 @@ In “System variables” square, double click on “Path” to edit the PATH en
 * Click on “New” button and add "YOURITKFOLDER\out\install\x64-Debug\bin"
 * Click on “New” button and add "YOURVTKFOLDER\out\install\x64-Debug\bin"
 * For users, click on “New” button and add  
-"YOURclITKFOLDER\vv-master\out\install\x64-Debug\bin"
-* For contributors, click on “New” button and add  
+"YOURclITKFOLDER\vv-master\out\install\x64-Debug\bin"  
+For contributors, click on “New” button and add  
 "YOURclITKFOLDER\vv\out\install\x64-Debug\bin"
 
 ![WinEditEnvironmentVariable](https://user-images.githubusercontent.com/106101286/170834163-35eed990-b50d-4a83-9ff6-35155bf4e3f7.png)
 
-Now, you can use all tools in YOURclITKFOLDER\vv-master\out\install\x64-Debug\bin for users or YOURclITKFOLDER\vv\out\install\x64-Debug\bin for contributors
+Now, you can use all tools in YOURclITKFOLDER\vv-master\out\install\x64-Debug\bin for users or YOURclITKFOLDER\vv\out\install\x64-Debug\bin for contributors.
 
 <br>
 
