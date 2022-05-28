@@ -5,7 +5,7 @@
 <br>
   
 ## 1. clITK ?
-clITK (for Command Line Insight Toolkit) is a toolbox for medical image processing and analysis. This set of solutions includes algorithms for pre-processing, segmentation, registration, analysis, evaluation of the results obtained as well as the VV visualization tool and more! This wiki presents you the installation steps of the tutorials for using these tools.
+clITK (for Command Line Insight Toolkit) is a toolbox for medical image processing and analysis. This set of solutions includes algorithms for pre-processing, segmentation, registration, analysis, evaluation of the results obtained as well as the VV visualization tool and more. This wiki presents you the installation steps of the tutorials for using these tools.
 
 <br>
 
@@ -39,7 +39,7 @@ Depending on your use of clITK there are 2 ways to download it:
 2. For contributors, use git to download and upload files)
 
 **For users**  
-Click on the link below: [https://github.com/benpresles/vv](https://github.com/benpresles/vv) 
+Click on the link below: [https://github.com/benpresles/vv](https://github.com/benpresles/vv)  
 Click on **“Code”** green button > **“Download ZIP”**
 
 ![clitk11](https://user-images.githubusercontent.com/106101286/170833898-df0155d9-b491-40f4-aa43-c04471367567.png)
@@ -48,7 +48,7 @@ Click on **“Code”** green button > **“Download ZIP”**
 Uncompressed the vv-master.zip files in the folder **“YOURclITKFOLDER\vv-master”**
 
 **For contributors**  
-Click on the link below: [https://github.com/benpresles/vv](https://github.com/benpresles/vv) 
+Click on the link below: [https://github.com/benpresles/vv](https://github.com/benpresles/vv)  
 Click on “Code” green button and then click on the button next to the URL to copy it.
 
 ![clitk22](https://user-images.githubusercontent.com/106101286/170833913-cec52fd7-bbe6-4394-9d01-118cf260ab24.png)
