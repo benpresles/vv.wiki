@@ -31,9 +31,9 @@ Wait the ending of CMake process (the output from CMake is displayed in the “O
 
 Wait again the “Cmake generation finished” signal and then in “CMake Variables and cache”:  
 1. Checked “Show advanced variables”  
-2. Checked **“BUILD_SHARED_LIBS”**, this option is now checked and in blod  
+2. Make sure **“BUILD_SHARED_LIBS”** option is checked if so, go to the step 3. Otherwise, checked it. This option is now checked and in blod  
 * Save the CMakeSettings.json file (File > Save CMakeSettings.json or Ctrl + S)  
-* The option is checked and not in bold  
+* The option is checked and not in bold 
 
 ![ITK44](https://user-images.githubusercontent.com/106101286/170846130-6fe6ef61-0381-4be3-99b3-344f772c9774.png)
 
