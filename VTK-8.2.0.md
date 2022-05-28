@@ -22,8 +22,7 @@ Open Visual Studio 2022 and click on **“Open a local folder”**.
 
 <br>
 
-Select the folder C:\clITK\SRC\VTK-8.2.0  
-Wait the ending of CMake process (the output from CMake is displayed in the “Output” square in Visual Studio window). When the Cmake shows the message **“CMake generation finished”**, click on **“Open CMake Settings editor”** to edit the compilation parameters of VTK.
+Select the folder "YOURVTKFOLDER". Wait the ending of CMake process (the output from CMake is displayed in the “Output” square in Visual Studio window). When the Cmake shows the message **“CMake generation finished”**, click on **“Open CMake Settings editor”** to edit the compilation parameters of VTK.
 
 ![VTK22](https://user-images.githubusercontent.com/106101286/170846294-e99510d9-d389-4d00-b35a-cd9a546f2076.png)
 
