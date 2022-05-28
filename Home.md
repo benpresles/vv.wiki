@@ -139,15 +139,17 @@ In “System variables” square, double click on “Path” to edit the PATH en
 
 ![WinEnvironmentVariables](https://user-images.githubusercontent.com/106101286/170834151-2cffcaaa-3821-4674-b567-8cb2f59bf147.png)
 
-Click on “New” button and add YOURQT5FOLDER\5.12.2\msvc2017_64\bin
+Click on “New” button and add "YOURQT5FOLDER\5.12.2\msvc2017_64\bin"
 
-Click on “New” button and add YOURITKFOLDER\out\install\x64-Debug\bin
+Click on “New” button and add "YOURITKFOLDER\out\install\x64-Debug\bin"
 
-Click on “New” button and add YOURVTKFOLDER\out\install\x64-Debug\bin
+Click on “New” button and add "YOURVTKFOLDER\out\install\x64-Debug\bin"
 
-For users, click on “New” button and add YOURclITKFOLDER\vv-master\out\install\x64-Debug\bin
+For users, click on “New” button and add 
+"YOURclITKFOLDER\vv-master\out\install\x64-Debug\bin"
 
-For contributors, click on “New” button and add YOURclITKFOLDER\vv\out\install\x64-Debug\bin
+For contributors, click on “New” button and add 
+"YOURclITKFOLDER\vv\out\install\x64-Debug\bin"
 
 ![WinEditEnvironmentVariable](https://user-images.githubusercontent.com/106101286/170834163-35eed990-b50d-4a83-9ff6-35155bf4e3f7.png)
 
