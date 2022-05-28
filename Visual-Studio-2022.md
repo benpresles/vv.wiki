@@ -4,7 +4,7 @@
 
 ## To download  
 To download Visual Studio 2022, click on the link below: [https://visualstudio.microsoft.com/fr/](https://visualstudio.microsoft.com/fr/)  
-Choose Download Visual Studio > Community 2022  
+Choose **"Download Visual Studio" > "Community 2022"**  
 ![VS11](https://user-images.githubusercontent.com/106101286/170844287-f84d1cd0-5e8a-4536-8cfa-be166b7bfdb3.png)
 
 <br>
