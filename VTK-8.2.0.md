@@ -10,7 +10,7 @@ In “Previous Release (8.2.0) > Source” click on “VTK-8.2.0.zip“ to downl
 
 ![VTK11](https://user-images.githubusercontent.com/106101286/170846264-d6ecf0f7-3fea-4713-b3c6-43ae581a875f.png)
 
-Create a folder “YOURVTKFOLDER”. Uncompressed “VTK-8.2.0.zip“ here.
+Create a folder “YOURVTKFOLDER”. Uncompressed “VTK-8.2.0.zip“ here.  
 CAUTION: this path must not be longer than 35 characters, otherwise you may get an error message when you open the folder with Visual Studio 2022.
 
 <br>
