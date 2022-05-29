@@ -12,16 +12,16 @@ In the main page of the git website click on **“Download“** to download the 
 <br>
 
 ## To install
-Launch Git-2.36.1-64-bits.exe (or newest),  
-Click on Next button to accept the GNU General Public License.
+Launch **"Git-2.36.1-64-bits.exe"** (or newest),  
+Click on **"Next"** button to accept the GNU General Public License.
 
 ![git2](https://user-images.githubusercontent.com/106101286/170846611-1f73f894-2ba9-44e5-9813-e9d7d6665b55.png)
 
 <br>
 
-Choose a folder for git. Click on “Next” button.  
-For all following step, keep the default settings, click on “Next” button (12 times), and “Install” button for the last option.  
-To finish, click on “Finish” button.  
+Choose a folder for git. Click on **“Next”** button.  
+For all following step, keep the default settings, click on **“Next”** button (12 times), and “Install” button for the last option.  
+To finish, click on **“Finish”** button.  
 
 ![git3](https://user-images.githubusercontent.com/106101286/170846613-d6b1197b-664d-4b2b-84c4-ee94b2bb4809.png)
 
