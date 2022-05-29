@@ -5,13 +5,13 @@ Git is a free and open source distributed version control system designed to han
 
 ## To download
 Click on the link below: [https://git-scm.com/](https://git-scm.com/)  
-In the main page of the git website click on “Download“ to download the latest version.
+In the main page of the git website click on **“Download“** to download the latest version.
 
 ![git1](https://user-images.githubusercontent.com/106101286/170846608-7fbd9621-c220-49ec-b5c2-2a5dc5635f57.png)
 
 <br>
 
-##To install
+## To install
 Launch Git-2.36.1-64-bits.exe (or newest),  
 Click on Next button to accept the GNU General Public License.
 
