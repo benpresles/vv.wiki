@@ -21,7 +21,7 @@ To use clitk, your system needs the following third party software (click on the
 * [Qt 5.12](https://github.com/benpresles/vv/wiki/Qt-5.12)  
 * [ITK 4.13.3](https://github.com/benpresles/vv/wiki/ITK-4.13.3)  
 * [VTK 8.2.0](https://github.com/benpresles/vv/wiki/VTK-8.2.0)  
-* Git 2.36.1  
+* [Git 2.36.1](https://github.com/benpresles/vv/wiki/git-2.36.1)  
 
 Other versions are compatible but not tested yet, we advise you to use the one indicated.
 
