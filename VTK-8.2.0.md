@@ -34,7 +34,7 @@ Wait again the “Cmake generation finished” signal and then in “CMake Varia
 * Save the CMakeSettings.json file (File > Save CMakeSettings.json or Ctrl + S)  
 * The option is checked and not in bold  
 
-![VTK33](https://user-images.githubusercontent.com/106101286/170846306-f60ff35b-ca5b-48a8-9dd7-5428a4b0380d.png)
+![VTK33](https://user-images.githubusercontent.com/106101286/170846574-31a24d24-7edc-4c09-8230-a43728c732de.png)
 
 <br>
 
