@@ -11,7 +11,7 @@ clITK (for Command Line Insight Toolkit) is a toolbox for medical image processi
 2. [Download clITK](#2-download-clitk)
 3. [Compiling clITK](#3-compiling-clitk)
 4. [clITK tools Wiki and examples](#4-clitk-tools-wiki-and-examples)
-5. [Create a new tool for clITK](#5-creat-a-new-tool-for-clitk)
+5. [Create a new tool for clITK (only for contributers)](#5-creat-a-new-tool-for-clitk)
 
 <br>
 
