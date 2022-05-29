@@ -20,7 +20,7 @@ Click on **"Next"** button to accept the GNU General Public License.
 <br>
 
 Choose a folder for git. Click on **“Next”** button.  
-For all following step, keep the default settings, click on **“Next”** button (12 times), and “Install” button for the last option.  
+For all following step, keep the default settings, click on **“Next”** button (12 times), and **“Install”** button for the last option.  
 To finish, click on **“Finish”** button.  
 
 ![git3](https://user-images.githubusercontent.com/106101286/170846613-d6b1197b-664d-4b2b-84c4-ee94b2bb4809.png)
