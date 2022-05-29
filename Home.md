@@ -11,7 +11,7 @@ clITK (for Command Line Insight Toolkit) is a toolbox for medical image processi
 2. [Download clITK](#2-download-clitk)
 3. [Compiling clITK](#3-compiling-clitk)
 4. [clITK tools Wiki and examples](#4-clitk-tools-wiki-and-examples)
-5. [Create a new tool for clITK (only for contributers)](#5-creat-a-new-tool-for-clitk)
+5. [Create a new tool for clITK](#5-creat-a-new-tool-for-clitk)
 
 <br>
 
@@ -21,7 +21,7 @@ To use clitk, your system needs the following third party software (click on the
 * [Qt 5.12](https://github.com/benpresles/vv/wiki/Qt-5.12)  
 * [ITK 4.13.3](https://github.com/benpresles/vv/wiki/ITK-4.13.3)  
 * [VTK 8.2.0](https://github.com/benpresles/vv/wiki/VTK-8.2.0)  
-* [Git 2.36.1](https://github.com/benpresles/vv/wiki/git-2.36.1)  
+* [Git 2.36.1](https://github.com/benpresles/vv/wiki/git-2.36.1) (only for contributers)  
 
 Other versions are compatible but not tested yet, we advise you to use the one indicated.
 
