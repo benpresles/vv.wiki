@@ -31,7 +31,7 @@ Other versions are compatible but not tested yet, we advise you to use the one i
 Create on your computer a folder **“YOURclITKFOLDER”**.
 Depending on your use of clITK there are 2 ways to download it:
 1. For users, simple download of the archive
-2. For contributors, use git to download and upload files)
+2. For contributors, use git to download and upload files
 
 <br>  
 
