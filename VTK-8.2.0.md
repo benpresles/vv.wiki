@@ -15,7 +15,7 @@ CAUTION: this path must not be longer than 35 characters, otherwise you may get 
 
 <br>
 
-## To compil
+## To compile
 Open Visual Studio 2022 and click on **“Open a local folder”**.
 
 ![VSopening22](https://user-images.githubusercontent.com/106101286/170846277-f990d266-c200-4f50-996d-2c282f8849d4.png)
@@ -57,7 +57,7 @@ If you have made a change:
 
 <br>
 
-5. To compil,  
+5. To compile,  
 * Click on **“Build” > “Build All”** in the menu bar  
 * Click on **“Build” > “Install VTK”** in the menu bar  
 VTK is now install in YOURVTKFOLDER/out/install/x64-Debug by default (you can change this folder with the option CMAKE_INSTALL_PREFIX)
