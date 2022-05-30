@@ -133,7 +133,7 @@ If you have made a change:
 
 <br>  
 
-9. To compil, 
+9. To compile, 
 * Click on **“Build” > “Build All”** in the menu bar
 * Click on **“Build” > “Install CLITK”** in the menu bar
 CLITK is now install in “YOURCLITKFOLDER/vv-master/out/install/x64-Debug/bin” for users or “YOURCLITKFOLDER/vv/out/install/x64-Debug/bin” for contributors  by default (you can change this folder with the option “CMAKE_INSTALL_PREFIX”)
