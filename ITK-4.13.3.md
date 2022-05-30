@@ -15,7 +15,7 @@ CAUTION: this path must not be longer than 35 characters, otherwise you may get 
 
 <br>
 
-## To compil
+## To compile
 Open Visual Studio 2022 and click on **“Open a local folder”**.
 
 ![VSopening22](https://user-images.githubusercontent.com/106101286/170846095-bd16cd2e-cff2-433b-a3e9-36e4b11724c4.png)
@@ -49,7 +49,7 @@ Wait again the “Cmake generation finished” signal and then in “CMake Varia
 
 <br>
 
-4. To compil, 
+4. To compile, 
 * Click on **“Build” > “Build All”** in the menu bar  
 * Click on **“Build” > “Install ITK”** in the menu bar  
 ITK is now install in YOURITKFOLDER/out/install/x64-Debug by default (you can change this folder with the option CMAKE_INSTALL_PREFIX)  
