@@ -66,7 +66,7 @@ The CLITK project is now in **“YOURCLITKFOLDER\vv”**:
 
 ## 3. Compiling CLITK
 Open Visual Studio 2022 and click on **“Open a local folder”**:  
-![VSopening22](https://user-images.githubusercontent.com/106101286/170834056-6a939952-6e94-4a03-beea-6d9d5f4ff8db.png)
+![ITK2](https://user-images.githubusercontent.com/106101286/171067687-73aeaa8e-0f52-4ecb-8e48-a41cbf364699.png)
 
 <br>  
 
