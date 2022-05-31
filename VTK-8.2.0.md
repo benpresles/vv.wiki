@@ -5,7 +5,7 @@ VTK (for Visualization Toolkit) is open source software for manipulating and dis
 <br>
 
 ## To download
-Click on the link below: [https://vtk.org/download/](https://vtk.org/download/)  
+Click on the link below: [https://vtk.org/download](https://vtk.org/download)  
 In “Previous Release (8.2.0) > Source” click on “VTK-8.2.0.zip“ to download.
 
 ![VTK11v2](https://user-images.githubusercontent.com/106101286/171159032-a766794d-2794-47e3-96b4-ef65582ec71a.png)
