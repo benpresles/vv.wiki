@@ -1,7 +1,7 @@
 ![logoHOME](https://user-images.githubusercontent.com/106101286/171228882-c47a9e2c-3d15-4c77-8736-a29bfb085dcd.png)
 
   
-CLITK (for Command Line Insight Toolkit) is a toolbox for medical image processing and analysis. This set of solutions includes algorithms for pre-processing, segmentation, registration, analysis, evaluation of the results obtained as well as the VV visualization tool and more. This wiki presents you the installation steps of the tutorials for using these tools.
+CLITK (for Command Line Insight Toolkit) is a multiplatform toolbox for medical image processing and analysis. This set of solutions includes algorithms for pre-processing, segmentation, registration, analysis, evaluation of the results obtained as well as the VV visualization tool and more. This wiki presents you the installation steps of the tutorials for using these tools. This tutorial was done on Windows 10 and will be done soon on other OS.
 
 <br>
 
