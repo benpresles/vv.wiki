@@ -57,9 +57,7 @@ In your Git folder, launch **“git-cmd.exe”**.
 Go to **“YOURCLITKFOLDER”** and enter the command **“git clone + the copied URL"** ([https://github.com/benpresles/vv.git](https://github.com/benpresles/vv.git)).  
 The CLITK project is now in **“YOURCLITKFOLDER\vv”**:  
 
-![clitk3](https://user-images.githubusercontent.com/106101286/170833919-0664e904-64e2-4c9e-b691-4855427b0f29.png)
-
-
+![clitk3](https://user-images.githubusercontent.com/106101286/171128199-32e01a60-6b77-41ef-bf71-cf95b46de5a5.png)
 
 <br>
 
@@ -145,11 +143,11 @@ For Windows 10 system:
 Press “Start” button > enter “Edit the system environment variables” (you must be Administrator to do that)  
 Click on “Environment variables” button
 
-![WinSystemProperties](https://user-images.githubusercontent.com/106101286/171113401-38775244-2120-48f3-b807-088f161ad9bf.png)
+![WinSystemProperties](https://user-images.githubusercontent.com/106101286/171127875-08cab41f-ce09-4e24-b0d6-b9bf99078f37.png)
 
 In “System variables” square, double click on “Path” to edit the PATH environment variable.
 
-![WinEnvironmentVariables](https://user-images.githubusercontent.com/106101286/171127028-62dd64db-04b9-4977-9072-0b2af0a9080a.png)
+![WinEnvironmentVariables](https://user-images.githubusercontent.com/106101286/171127848-efd853c4-7840-42ef-bb92-f6c16fe20dbb.png)
 
 * Click on “New” button and add "YOURQT5FOLDER\5.12.2\msvc2017_64\bin"
 * Click on “New” button and add "YOURITKFOLDER\out\install\x64-Debug\bin"
