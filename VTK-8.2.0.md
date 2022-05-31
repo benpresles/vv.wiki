@@ -18,7 +18,7 @@ CAUTION: this path must not be longer than 35 characters, otherwise you may get 
 ## To compile
 Open Visual Studio 2022 and click on **“Open a local folder”**.
 
-![VSopening22](https://user-images.githubusercontent.com/106101286/170846277-f990d266-c200-4f50-996d-2c282f8849d4.png)
+![VSOpenning](https://user-images.githubusercontent.com/106101286/171159338-3f2e748c-0d66-44b2-ac42-2ebd1f463dbd.png)
 
 <br>
 
