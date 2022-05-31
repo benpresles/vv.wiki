@@ -92,14 +92,14 @@ If you have made a change:
 <br>  
 
 3. Make sure **“ITK_DIR”** option is correct.  
-The good folder is **“YOURITKFOLDER/out/install/x64-Debug/lib/cmake/ITK-4.13”**.  
+By default for a Debug Mode compilation, the good folder is **“YOURITKFOLDER/out/install/x64-Debug/lib/cmake/ITK-4.13”**.  
 If you have made a change:
 * Save the CMakeSettings.json file (“File” > “Save CMakeSettings.json” or Ctrl + S)
 * The option is checked and not in bold
 <br>
 
 4. Make sure **“VTK_DIR”** option is correct.  
-The good folder is **“YOURVTKFOLDER/out/install/x64-Debug/lib/cmake/vtk-8.2”**.  
+By default for a Debug Mode compilation, the good folder is **“YOURVTKFOLDER/out/install/x64-Debug/lib/cmake/vtk-8.2”**.  
 If you have made a change:
 * Save the CMakeSettings.json file (“File” > “Save CMakeSettings.json” or Ctrl + S)
 * The option is checked and not in bold
