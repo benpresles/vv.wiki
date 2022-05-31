@@ -145,11 +145,11 @@ For Windows 10 system:
 Press “Start” button > enter “Edit the system environment variables” (you must be Administrator to do that)  
 Click on “Environment variables” button
 
-![WinSystemProperties](https://user-images.githubusercontent.com/106101286/170834131-8db53255-cac0-41d2-976a-a4bcfeaf0d0b.png)
+![WinSystemProperties](https://user-images.githubusercontent.com/106101286/171113401-38775244-2120-48f3-b807-088f161ad9bf.png)
 
 In “System variables” square, double click on “Path” to edit the PATH environment variable.
 
-![WinEnvironmentVariables](https://user-images.githubusercontent.com/106101286/170834151-2cffcaaa-3821-4674-b567-8cb2f59bf147.png)
+![WinEnvironmentVariables](https://user-images.githubusercontent.com/106101286/171113380-fa3d476c-be07-4f2d-92fd-8f00ac5ce86d.png)
 
 * Click on “New” button and add "YOURQT5FOLDER\5.12.2\msvc2017_64\bin"
 * Click on “New” button and add "YOURITKFOLDER\out\install\x64-Debug\bin"
