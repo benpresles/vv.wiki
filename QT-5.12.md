@@ -15,14 +15,14 @@ In your Download folder, click on **“qt-unified-windows-x86-4.3.0-1-online.exe
 During the first step (on “Welcome” page) you must create a QT free account.  
 Click on sign up to completed this step or log in if you have one account.  
 
-![QT22](https://user-images.githubusercontent.com/106101286/171220244-677ab9a9-b601-4193-babb-bff778f4d3c5.png)
+![QT22](https://user-images.githubusercontent.com/106101286/171226369-4683fd33-1c5e-4ef6-a3a0-d9041e3ff7a8.png)
 
 <br>
 
 In the following “Open Source Obligations” screen, checked “I have read and agree to the terms and conditions of using Open Source QT” and “I’m an individual and do not use Qt for any company”.
 Click on “Next” button.
 
-![QT33](https://user-images.githubusercontent.com/106101286/171220274-26f5ac52-f032-457b-8309-279d5ee50bd1.png)
+![QT33](https://user-images.githubusercontent.com/106101286/171226383-bf4f29a5-90b0-4640-9b0f-ba5a728ea618.png)
 
 <br>
 
@@ -30,20 +30,20 @@ On “Setup – Qt” page, click on ”Next” button.
 On “Contribute to Qt Development” page, do your choice and click on ”Next” button.
 On “Installation Folder” page, selected the wanted directory for Qt (in this tutorial, names YOURQT5FOLDER), and checked “Custom installation” and click on ”Next” button.
 
-![QT44](https://user-images.githubusercontent.com/106101286/171220313-0d432e22-e221-4539-9bbc-babbaacf9ba0.png)
+![QT44](https://user-images.githubusercontent.com/106101286/171226402-f7c1d1b8-32dc-47b1-aef2-1235a63de71d.png)
 
 <br>
 
 On “Select Components” checked the “Archive” > “Filter” and checked the component below.  
 In Qt 5.12.2:
 
-![QT55](https://user-images.githubusercontent.com/106101286/171220344-25e8c505-51f6-479d-aec3-e71800415971.png)
+![QT55](https://user-images.githubusercontent.com/106101286/171226418-69370104-0700-4fbd-90ca-52fc86b64772.png)
 
 <br>
 
 In “Developer and Designer Tools:
 
-![QT66](https://user-images.githubusercontent.com/106101286/171220376-77bf00e1-902c-4641-a331-243089aba15d.png)
+![QT66](https://user-images.githubusercontent.com/106101286/171226431-4c1cf9e9-d583-42d1-8d30-dbb0f171b322.png)
 
 <br>
 
