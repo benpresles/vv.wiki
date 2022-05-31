@@ -49,7 +49,7 @@ If you have made a change:
 * Save the CMakeSettings.json file (“File” > “Save CMakeSettings.json” or Ctrl + S)  
 * The option is checked and not in bold  
 
-![VTK44](https://user-images.githubusercontent.com/106101286/170846342-4d01c12d-b281-481c-9a67-b6e1711c5cc9.png)
+![VTK44v2](https://user-images.githubusercontent.com/106101286/171163854-b3adfee4-2180-49de-8894-69906d6751a9.png)
 
 <br>
 
