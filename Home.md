@@ -69,7 +69,7 @@ For users only, select the folder **“YOURCLITKFOLDER\vv-master”.**
 For contributors, select the folder **“YOURCLITKFOLDER\vv”.**  
 Wait the ending of CMake process (the output from CMake is displayed in the “Output” square in Visual Studio window). When the Cmake shows the message “CMake generation finished”, click on **“Open CMake Settings editor”** to edit the compilation parameters of CLITK:
 
-![clitk44V2](https://user-images.githubusercontent.com/106101286/171111970-0f9765af-031a-4f0d-b2d5-8dacf87fcfbd.png)
+![clitk44V2](https://user-images.githubusercontent.com/106101286/171135555-9e195b1a-0c42-4d01-9788-ff78bf236bac.png)
 
 <br>  
 
