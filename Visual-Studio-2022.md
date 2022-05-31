@@ -22,6 +22,7 @@ When the installation is done, sign in to Visual Studio with a free Microsoft ac
 <br>
 
 Visual Studio is ready for the following steps (ITK, VTK & clITK compilation). Click on Start Visual Studio and close this one.
-![VS44](https://user-images.githubusercontent.com/106101286/170844323-de7c3c32-1c6f-4205-a5c7-0275b6e45718.png)
+![VS44v2](https://user-images.githubusercontent.com/106101286/171158546-d8dfdd1d-d7bc-4e50-b115-285f53327554.png)
+
 
 
