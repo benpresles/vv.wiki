@@ -1,5 +1,5 @@
 ![1280px-Git-logo svg](https://user-images.githubusercontent.com/106101286/170846605-5926a973-35e1-4207-a5e7-42305a39da02.png)  
-Git is a free and open source distributed version control system designed to handle everything from small to very large projects with speed and efficiency. This tool is not required for the operation of clITK in user mode. You will need it if you want to prepend your tools to the clITK project :)
+Git is a free and open source distributed version control system designed to handle everything from small to very large projects with speed and efficiency. This tool is not required for the operation of clITK in user mode. You will need it if you want to prepend your tools to the CLITK project :)
 
 <br>
 
