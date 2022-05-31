@@ -8,7 +8,7 @@ Qt is an cross-platform framework and tools for designe, develop & deploy user i
 Click on the link below: [www.qt.io/download-qt-installer](http://www.qt.io/download-qt-installer)  
 At the bottom of this page, click on **“Download”** button to obtain the **“QT Online Installer for Windows”**.  
   
-![QT11](https://user-images.githubusercontent.com/106101286/170845925-4dc07939-d34d-4167-a053-5679da13c48a.png)
+![QT11](https://user-images.githubusercontent.com/106101286/171218231-0bdaae4b-3c57-40a0-8ec5-c3bc565bc0aa.png)
 
 ## To install
 In your Download folder, click on **“qt-unified-windows-x86-4.3.0-1-online.exe”** file to open the QT Setup.  
