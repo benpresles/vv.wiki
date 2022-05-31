@@ -17,7 +17,7 @@ During installation, check **“Desktop development with C++”**
 <br>
 
 When the installation is done, sign in to Visual Studio with a free Microsoft account (if you don’t have one, click on “Create one!”)  
-![VS33](https://user-images.githubusercontent.com/106101286/170844310-4bbae4fe-137c-4cb8-93ea-e29498d8ea8c.png)
+![VS33v2](https://user-images.githubusercontent.com/106101286/171157920-1932e860-423d-43af-8d7f-e0eb71325876.png)
 
 <br>
 
