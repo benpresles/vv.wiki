@@ -51,8 +51,7 @@ Uncompressed the vv-master.zip files in the folder **“YOURCLITKFOLDER\vv-maste
 Click on the link below: [https://github.com/benpresles/vv](https://github.com/benpresles/vv)  
 Click on **“Code”** button and then click on the button next to the URL to copy it:
 
-![clitk22](https://user-images.githubusercontent.com/106101286/170833913-cec52fd7-bbe6-4394-9d01-118cf260ab24.png)
-
+![clitk22](https://user-images.githubusercontent.com/106101286/171110175-cfce6422-af1f-49d3-8498-d97a47a6493c.png)
 
 In your Git folder, launch **“git-cmd.exe”**.  
 Go to **“YOURCLITKFOLDER”** and enter the command **“git clone + the copied URL"** ([https://github.com/benpresles/vv.git](https://github.com/benpresles/vv.git)).  
