@@ -24,7 +24,7 @@ Open Visual Studio 2022 and click on **“Open a local folder”**.
 
 Select the folder "YOURVTKFOLDER". Wait the ending of CMake process (the output from CMake is displayed in the “Output” square in Visual Studio window). When the Cmake shows the message **“CMake generation finished”**, click on **“Open CMake Settings editor”** to edit the compilation parameters of VTK.
 
-![ITK44v2](https://user-images.githubusercontent.com/106101286/171159867-e02e0eb3-c806-4a0e-8405-33ef88193d88.png)
+![clitk44V2](https://user-images.githubusercontent.com/106101286/171161944-161212c2-b434-4657-b696-5131f3648b8d.png)
 
 <br>
 
@@ -34,7 +34,7 @@ Wait again the “Cmake generation finished” signal and then in “CMake Varia
 * Save the CMakeSettings.json file (File > Save CMakeSettings.json or Ctrl + S)  
 * The option is checked and not in bold  
 
-![VTK33](https://user-images.githubusercontent.com/106101286/170846574-31a24d24-7edc-4c09-8230-a43728c732de.png)
+![VTK33v2](https://user-images.githubusercontent.com/106101286/171161973-3db5da9b-f3dd-43f4-ba83-d591880cb220.png)
 
 <br>
 
