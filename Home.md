@@ -159,7 +159,7 @@ In “System variables” square, double click on “Path” to edit the PATH en
 For contributors, click on “New” button and add  
 "YOURCLITKFOLDER\vv\out\install\x64-Debug\bin"
 
-![WinEditEnvironmentVariable](https://user-images.githubusercontent.com/106101286/170834163-35eed990-b50d-4a83-9ff6-35155bf4e3f7.png)
+![WinEditEnvironmentVariable](https://user-images.githubusercontent.com/106101286/171112712-e7bc8845-c486-4460-905f-b3f02d49e46b.png)
 
 Now, you can use all tools in "YOURCLITKFOLDER\vv-master\out\install\x64-Debug\bin" for users or "YOURCLITKFOLDER\vv\out\install\x64-Debug\bin" for contributors.
 
