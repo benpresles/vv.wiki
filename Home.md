@@ -39,7 +39,7 @@ Depending on your use of CLITK there are 2 ways to download it:
 Click on the link below: [https://github.com/benpresles/vv](https://github.com/benpresles/vv)  
 Click on **“Code”** button > **“Download ZIP”**:
 
-![clitk11](https://user-images.githubusercontent.com/106101286/171134477-9e1800cc-ebc1-4dbf-b286-def602efa5ff.png)
+![clitk11](https://user-images.githubusercontent.com/106101286/171135253-992af986-00dc-4a14-a228-f4bb1a834e08.png)
 
 Uncompressed the vv-master.zip files in the folder **“YOURCLITKFOLDER\vv-master”**.
 
