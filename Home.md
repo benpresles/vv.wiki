@@ -55,7 +55,7 @@ In your Git folder, launch **“git-cmd.exe”**.
 Go to **“YOURCLITKFOLDER”** and enter the command **“git clone + the copied URL"** ([https://github.com/benpresles/vv.git](https://github.com/benpresles/vv.git)).  
 The CLITK project is now in **“YOURCLITKFOLDER\vv”**:  
 
-![clitk3](https://user-images.githubusercontent.com/106101286/171128199-32e01a60-6b77-41ef-bf71-cf95b46de5a5.png)
+![clitk3](https://user-images.githubusercontent.com/106101286/171185830-9f741a28-46d7-47b6-9ba3-cae309f7006c.png)
 
 <br>
 
