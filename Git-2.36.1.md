@@ -4,7 +4,7 @@ Git is a free and open source distributed version control system designed to han
 <br>
 
 ## To download
-Click on the link below: [https://git-scm.com/](https://git-scm.com/)  
+Click on the link below: [https://git-scm.com](https://git-scm.com)  
 In the main page of the git website click on **“Download“** to download the latest version.
 
 ![git1](https://user-images.githubusercontent.com/106101286/170846608-7fbd9621-c220-49ec-b5c2-2a5dc5635f57.png)
