@@ -39,7 +39,7 @@ Depending on your use of CLITK there are 2 ways to download it:
 Click on the link below: [https://github.com/benpresles/vv](https://github.com/benpresles/vv)  
 Click on **“Code”** button > **“Download ZIP”**:
 
-![clitk11](https://user-images.githubusercontent.com/106101286/171130981-3c3754c2-ba3f-4921-b4c8-3d0874ba5acc.png)
+![clitk11](https://user-images.githubusercontent.com/106101286/171134477-9e1800cc-ebc1-4dbf-b286-def602efa5ff.png)
 
 Uncompressed the vv-master.zip files in the folder **“YOURCLITKFOLDER\vv-master”**.
 
@@ -49,7 +49,7 @@ Uncompressed the vv-master.zip files in the folder **“YOURCLITKFOLDER\vv-maste
 Click on the link below: [https://github.com/benpresles/vv](https://github.com/benpresles/vv)  
 Click on **“Code”** button and then click on the button next to the URL to copy it:
 
-![clitk22](https://user-images.githubusercontent.com/106101286/171110175-cfce6422-af1f-49d3-8498-d97a47a6493c.png)
+![clitk22](https://user-images.githubusercontent.com/106101286/171134504-f1c50a74-733a-4e1f-a27e-9652f70822e0.png)
 
 In your Git folder, launch **“git-cmd.exe”**.  
 Go to **“YOURCLITKFOLDER”** and enter the command **“git clone + the copied URL"** ([https://github.com/benpresles/vv.git](https://github.com/benpresles/vv.git)).  
