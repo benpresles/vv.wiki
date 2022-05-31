@@ -1,6 +1,6 @@
 ![Visualization_Toolkit_logo svg](https://user-images.githubusercontent.com/106101286/170846249-79497faf-ad9a-4e1e-9d12-4ff75917b347.png)
 
-VTK (for Visualization Toolkit) is open source software for manipulating and displaying scientific data. It comes with state-of-the-art tools for 3D rendering, a suite of widgets for 3D interaction, and extensive 2D plotting capability. This library is necessary to use clITK.
+VTK (for Visualization Toolkit) is open source software for manipulating and displaying scientific data. It comes with state-of-the-art tools for 3D rendering, a suite of widgets for 3D interaction, and extensive 2D plotting capability. This library is necessary to use CLITK.
 
 <br>
 
