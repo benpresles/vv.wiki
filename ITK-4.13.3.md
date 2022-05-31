@@ -5,7 +5,7 @@ ITK (for Insight Toolkit) is an open-source, cross-platform library that provide
 <br>
 
 ## To download
-Click on the link below: [https://itk.org/download/](https://itk.org/download/)  
+Click on the link below: [https://itk.org/download](https://itk.org/download)  
 In “An Earlier Release - No longer supported (4.13.3) > Library Source Code” click on “InsightToolkit-4.13.3.zip“ to download.
 
 ![ITK11](https://user-images.githubusercontent.com/106101286/171150201-8f799cfa-f9dc-453d-a32d-6173742567e8.png)
