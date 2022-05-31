@@ -149,7 +149,7 @@ Click on “Environment variables” button
 
 In “System variables” square, double click on “Path” to edit the PATH environment variable.
 
-![WinEnvironmentVariables](https://user-images.githubusercontent.com/106101286/171113380-fa3d476c-be07-4f2d-92fd-8f00ac5ce86d.png)
+![WinEnvironmentVariables](https://user-images.githubusercontent.com/106101286/171127028-62dd64db-04b9-4977-9072-0b2af0a9080a.png)
 
 * Click on “New” button and add "YOURQT5FOLDER\5.12.2\msvc2017_64\bin"
 * Click on “New” button and add "YOURITKFOLDER\out\install\x64-Debug\bin"
@@ -159,7 +159,7 @@ In “System variables” square, double click on “Path” to edit the PATH en
 For contributors, click on “New” button and add  
 "YOURCLITKFOLDER\vv\out\install\x64-Debug\bin"
 
-![WinEnvironmentVariables](https://user-images.githubusercontent.com/106101286/171126878-34b2da91-2ff7-4f73-9bc6-3a3aa3a316dc.png)
+![WinEditEnvironmentVariable](https://user-images.githubusercontent.com/106101286/171127000-c1bf0ef7-4f6e-493c-9a64-f995bdf4379d.png)
 
 Now, you can use all tools in "YOURCLITKFOLDER\vv-master\out\install\x64-Debug\bin" for users or "YOURCLITKFOLDER\vv\out\install\x64-Debug\bin" for contributors.
 
