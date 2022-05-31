@@ -37,7 +37,7 @@ On “Installation Folder” page, selected the wanted directory for Qt (in this
 On “Select Components” checked the “Archive” > “Filter” and checked the component below.  
 In Qt 5.12.2:
 
-![QT55](https://user-images.githubusercontent.com/106101286/171226418-69370104-0700-4fbd-90ca-52fc86b64772.png)
+![QT55](https://user-images.githubusercontent.com/106101286/171229944-4fbcabc7-c4d9-4ecc-b303-0551350f5138.png)
 
 <br>
 
