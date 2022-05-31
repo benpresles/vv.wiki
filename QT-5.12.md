@@ -8,21 +8,21 @@ Qt is an cross-platform framework and tools for designe, develop & deploy user i
 Click on the link below: [www.qt.io/download-qt-installer](http://www.qt.io/download-qt-installer)  
 At the bottom of this page, click on **“Download”** button to obtain the **“QT Online Installer for Windows”**.  
   
-![QT11](https://user-images.githubusercontent.com/106101286/171218231-0bdaae4b-3c57-40a0-8ec5-c3bc565bc0aa.png)
+![QT11](https://user-images.githubusercontent.com/106101286/171220215-d166c092-65ce-4f62-8a4d-ca3934da096b.png)
 
 ## To install
 In your Download folder, click on **“qt-unified-windows-x86-4.3.0-1-online.exe”** file to open the QT Setup.  
 During the first step (on “Welcome” page) you must create a QT free account.  
 Click on sign up to completed this step or log in if you have one account.  
 
-![QT22](https://user-images.githubusercontent.com/106101286/170845223-39a5fa4e-7b66-4215-9856-3ad2f81402a2.png)
+![QT22](https://user-images.githubusercontent.com/106101286/171220244-677ab9a9-b601-4193-babb-bff778f4d3c5.png)
 
 <br>
 
 In the following “Open Source Obligations” screen, checked “I have read and agree to the terms and conditions of using Open Source QT” and “I’m an individual and do not use Qt for any company”.
 Click on “Next” button.
 
-![QT33](https://user-images.githubusercontent.com/106101286/170845233-d5439092-94c6-4485-9793-cb6609d9cf35.png)
+![QT33](https://user-images.githubusercontent.com/106101286/171220274-26f5ac52-f032-457b-8309-279d5ee50bd1.png)
 
 <br>
 
@@ -30,20 +30,20 @@ On “Setup – Qt” page, click on ”Next” button.
 On “Contribute to Qt Development” page, do your choice and click on ”Next” button.
 On “Installation Folder” page, selected the wanted directory for Qt (in this tutorial, names YOURQT5FOLDER), and checked “Custom installation” and click on ”Next” button.
 
-![QT44](https://user-images.githubusercontent.com/106101286/170845239-7194f021-523b-4f5e-b3d2-20e24c5938b2.png)
+![QT44](https://user-images.githubusercontent.com/106101286/171220313-0d432e22-e221-4539-9bbc-babbaacf9ba0.png)
 
 <br>
 
 On “Select Components” checked the “Archive” > “Filter” and checked the component below.  
 In Qt 5.12.2:
 
-![QT55](https://user-images.githubusercontent.com/106101286/170845247-6e05abd4-390e-4640-b575-5368cbf2e347.png)
+![QT55](https://user-images.githubusercontent.com/106101286/171220344-25e8c505-51f6-479d-aec3-e71800415971.png)
 
 <br>
 
 In “Developer and Designer Tools:
 
-![QT66](https://user-images.githubusercontent.com/106101286/170845254-fe966b5a-281a-432f-b821-ea8cbc9bd550.png)
+![QT66](https://user-images.githubusercontent.com/106101286/171220376-77bf00e1-902c-4641-a331-243089aba15d.png)
 
 <br>
 
