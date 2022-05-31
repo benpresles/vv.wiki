@@ -87,7 +87,7 @@ If you have made a change:
 * Save the CMakeSettings.json file (“File” > “Save CMakeSettings.json” or Ctrl + S)
 * The option is checked and not in bold
 
-![clitk55](https://user-images.githubusercontent.com/106101286/170834100-a4bbd7da-8597-44dc-9592-1fae205ae560.png)
+![clitk55v2](https://user-images.githubusercontent.com/106101286/171133342-b6d35162-8f7f-451a-b3f4-9550a493856c.png)
 
 <br>  
 
