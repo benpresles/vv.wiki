@@ -1,7 +1,6 @@
 ![Visualization_Toolkit_logo svg](https://user-images.githubusercontent.com/106101286/170846249-79497faf-ad9a-4e1e-9d12-4ff75917b347.png)
 
 VTK (for Visualization Toolkit) is open source software for manipulating and displaying scientific data. It comes with state-of-the-art tools for 3D rendering, a suite of widgets for 3D interaction, and extensive 2D plotting capability. This library is necessary to use clITK.
-![VTK11v2](https://user-images.githubusercontent.com/106101286/171159032-a766794d-2794-47e3-96b4-ef65582ec71a.png)
 
 <br>
 
@@ -9,6 +8,7 @@ VTK (for Visualization Toolkit) is open source software for manipulating and dis
 Click on the link below: [https://vtk.org/download/](https://vtk.org/download/)  
 In “Previous Release (8.2.0) > Source” click on “VTK-8.2.0.zip“ to download.
 
+![VTK11v2](https://user-images.githubusercontent.com/106101286/171159032-a766794d-2794-47e3-96b4-ef65582ec71a.png)
 
 Create a folder “YOURVTKFOLDER”. Uncompressed “VTK-8.2.0.zip“ here.  
 CAUTION: this path must not be longer than 35 characters, otherwise you may get an error message when you open the folder with Visual Studio 2022.
