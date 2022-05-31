@@ -25,7 +25,7 @@ Open Visual Studio 2022 and click on **“Open a local folder”**.
 Select the folder “YOURITKFOLDER”.
 Wait the ending of CMake process (the output from CMake is displayed in the “Output” square in Visual Studio window). When the Cmake shows the message **“CMake generation finished”**, click on **“Open CMake Settings editor”** to edit the compilation parameters of ITK.
 
-![ITK33](https://user-images.githubusercontent.com/106101286/170846119-9209cdb4-1231-44b0-86ec-6e86820d3810.png)
+![clitk44V2](https://user-images.githubusercontent.com/106101286/171151305-444b96d5-696c-478d-bda3-95201a928609.png)
 
 <br>
 
